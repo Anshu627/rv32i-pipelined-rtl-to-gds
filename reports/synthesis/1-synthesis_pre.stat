@@ -1,0 +1,30 @@
+
+54. Printing statistics.
+
+=== rv32i_core ===
+
+   Number of wires:               5450
+   Number of wire bits:           7306
+   Number of public wires:          97
+   Number of public wire bits:    1891
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               7207
+     $_ANDNOT_                    1275
+     $_AND_                         61
+     $_DFF_P_                       10
+     $_MUX_                       2576
+     $_NAND_                       121
+     $_NOR_                        160
+     $_NOT_                        282
+     $_ORNOT_                      148
+     $_OR_                         617
+     $_SDFFCE_PN0P_               1024
+     $_SDFFE_PP0N_                  94
+     $_SDFFE_PP0P_                  32
+     $_SDFF_PN0_                   123
+     $_SDFF_PP0_                   341
+     $_XNOR_                        81
+     $_XOR_                        262
+

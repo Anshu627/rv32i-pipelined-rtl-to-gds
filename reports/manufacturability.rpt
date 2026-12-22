@@ -1,0 +1,19 @@
+Design Name: rv32i_core
+Run Directory: /openlane/designs/rv32i_pipeline/runs/RUN_2026.08.31_19.27.41
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/rv32i_pipeline/runs/RUN_2026.08.31_19.27.41/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/rv32i_pipeline/runs/RUN_2026.08.31_19.27.41/logs/signoff/39-rv32i_core.lef.lvs.log
+Number of nets: 11595                      |Number of nets: 11595                      
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/rv32i_pipeline/runs/RUN_2026.08.31_19.27.41/logs/signoff/41-arc.log
+Pin violations: 114
+Net violations: 79
